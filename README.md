@@ -6,6 +6,12 @@ Spring über Steine, schlage in Serie und hol dir die Krone.
 
 [![Titelbild von Dame-Duell](vorschau.jpg)](https://godmodeai2025.github.io/dame-duell/)
 
+## Ton und Bewegung
+
+Du hörst das Setzen eines Steins, jeden einzelnen Sprung einer Schlagfolge und die Krönung zur Dame. Auf dem Startbild funkelt der Rand des Spielsteins.
+
+Der Lautsprecher im Spielmenü schaltet den Ton in diesem Tab ein und aus. Zu Beginn ist er aus. Mit dem Pausensymbol hältst du die Hintergrundanimation an. Bei aktivierter Systemeinstellung „Bewegung reduzieren“ bleibt das Startbild ruhig.
+
 ## Einen Raum eröffnen
 
 1. Wähle **Raum erstellen** und gib deinen Spielnamen ein.
